@@ -1,0 +1,291 @@
+pwa-projects/
+│
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── logo.png
+    ├── hero.jpg
+    ├── project1.jpg
+    ├── project2.jpg
+    └── project3.jpg
+images/logo.png
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PWA Projects | Home Improvements Pretoria</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png" alt="PWA Projects">
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>Professional Home Improvements in Pretoria</h1>
+
+<p>
+Quality workmanship, reliable service and affordable solutions
+for your home renovation and maintenance needs.
+</p>
+
+<div class="buttons">
+<a href="#contact" class="btn">Get A Quote</a>
+
+<a href="https://wa.me/27662273819" class="btn-secondary">
+WhatsApp Us
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="services" class="section">
+
+<h2>Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Renovations</h3>
+<p>Full home renovations and upgrades.</p>
+</div>
+
+<div class="card">
+<h3>Painting</h3>
+<p>Interior and exterior painting services.</p>
+</div>
+
+<div class="card">
+<h3>Roofing</h3>
+<p>Roof repairs and maintenance.</p>
+</div>
+
+<div class="card">
+<h3>Tiling</h3>
+<p>Professional wall and floor tiling.</p>
+</div>
+
+<div class="card">
+<h3>Waterproofing</h3>
+<p>Protect your property from water damage.</p>
+</div>
+
+<div class="card">
+<h3>General Maintenance</h3>
+<p>Reliable repairs and maintenance solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="section dark">
+
+<h2>About PWA Projects</h2>
+
+<p>
+PWA Projects provides professional home improvement,
+renovation and maintenance services throughout Pretoria
+and surrounding areas.
+
+We pride ourselves on quality workmanship,
+honest communication and customer satisfaction.
+</p>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2>Recent Projects</h2>
+
+<div class="gallery">
+
+<img src="images/project1.jpg">
+<img src="images/project2.jpg">
+<img src="images/project3.jpg">
+
+</div>
+
+</section>
+
+<section id="contact" class="section contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 066 227 3819</p>
+
+<p>✉️ pieter@pwaprojects.co.za</p>
+
+<p>📍 Pretoria, Gauteng</p>
+
+<a class="btn"
+href="https://wa.me/27662273819">
+Message on WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 PWA Projects. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+color:#22313F;
+background:#fff;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo img{
+height:80px;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+font-weight:600;
+color:#22313F;
+}
+
+.hero{
+height:90vh;
+background:url('images/hero.jpg') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.overlay{
+text-align:center;
+background:rgba(0,0,0,.55);
+padding:40px;
+color:white;
+width:100%;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.btn{
+background:#29E3E8;
+color:#22313F;
+padding:15px 30px;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+.btn-secondary{
+background:white;
+color:#22313F;
+padding:15px 30px;
+text-decoration:none;
+border-radius:5px;
+margin-left:15px;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:40px;
+font-size:2rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.dark{
+background:#22313F;
+color:white;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.contact p{
+margin-bottom:15px;
+}
+
+footer{
+background:#22313F;
+color:white;
+text-align:center;
+padding:20px;
+}
+console.log("PWA Projects Website Loaded");
